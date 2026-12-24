@@ -1,2 +1,2 @@
 # cyber-circuit
-Playable cyber circuit game. Built with HTML, CSS, and JavaScript.
+Playable cyber circuit game. Built with browser technologies.
